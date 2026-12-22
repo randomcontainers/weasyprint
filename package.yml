@@ -7,7 +7,7 @@ homepage: https://weasyprint.org/
 # licenses/). Pyphen is used under LGPL-2.1-or-later. Each of its hyphenation
 # dictionaries has its own license, stated in a README_hyph_*.txt file or at
 # the top of the .dic file; a few carry no license statement. Eight are under
-# the GPL only (see licenses/pyphen-0.18.1/dictionaries/README), which gives
+# the GPL only (see licenses/pyphen-0.19.0/dictionaries/README), which gives
 # GPL-2.0-or-later and GPL-3.0-only. To fit in 256 characters the expression
 # leaves out the licenses of the other dictionaries, MIT-0 (cffi) and 0BSD
 # (liblzma), which set no conditions, Beerware, which covers a few files of

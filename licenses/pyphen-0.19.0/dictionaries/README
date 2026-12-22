@@ -1,4 +1,4 @@
-Pyphen 0.18.1 includes hyphenation dictionaries from LibreOffice, in
+Pyphen 0.19.0 includes hyphenation dictionaries from LibreOffice, in
 pyphen/dictionaries/. Each has its own license, stated in a README_hyph_*.txt
 file or at the top of the .dic file. A few carry no license statement:
 eo, id_ID, mr_IN, nl_NL, ru_RU and sa_IN.
@@ -15,4 +15,5 @@ These dictionaries are under the GNU GPL only:
   hyph_ro_RO.dic   Romanian                 GPL, no version given
 
 Pyphen's COPYING.GPL is version 2 of the GPL. README_hyph_gl.txt refers to
-a copy of version 3 that is not in the wheel, so it is in COPYING.GPL-3 here.
+a copy of version 3 that is not in Pyphen's releases, so it is in COPYING.GPL-3
+here.
